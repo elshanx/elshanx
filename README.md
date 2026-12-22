@@ -1,6 +1,6 @@
-<a href="https://elshanx.github.io">
-  <img src="site.webp" alt="A scroll through my portfolio: Better call Elshan, my work, the blog and the front-end processor">
-</a><br><br>
+https://github.com/user-attachments/assets/41ccc2bd-66e7-46c3-b950-42025572a289
+
+**[Open the site](https://elshanx.github.io)**
 
 I'm a senior software engineer in Baku. At PASHA Bank I led the front end of the onboarding app for business clients, on a platform of 75+ micro frontends. I also built the React component library that 20+ developers there use.
 
