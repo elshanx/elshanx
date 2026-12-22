@@ -1,6 +1,6 @@
 <a href="https://elshanx.github.io">
   <img src="hero.png" alt="Better call Elshan: the home page of my portfolio">
-</a>
+</a><br><br>
 
 I'm a senior software engineer in Baku. At PASHA Bank I lead the front end of the onboarding app for business clients, on a platform of 75+ micro frontends. I also built the React component library that 20+ developers there use.
 
@@ -8,7 +8,7 @@ After work I make client websites and small developer tools.
 
 ### Projects
 
-| | | |
+| Project | What it does | Built with |
 |---|---|---|
 | [**qaqash**](https://github.com/elshanx/qaqash) | A pair of eyes in your Mac's notch that tells you when Claude Code needs you | Swift |
 | [**chronosphere**](https://github.com/elshanx/chronosphere) | Version control for AI engineering, with semantic diff and merge | Rust |
