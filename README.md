@@ -1,5 +1,5 @@
 <a href="https://elshanx.github.io">
-  <img src="hero.png" alt="Better call Elshan: the home page of my portfolio">
+  <img src="site.webp" alt="A scroll through my portfolio: Better call Elshan, my work, the blog and the front-end processor">
 </a><br><br>
 
 I'm a senior software engineer in Baku. At PASHA Bank I led the front end of the onboarding app for business clients, on a platform of 75+ micro frontends. I also built the React component library that 20+ developers there use.
