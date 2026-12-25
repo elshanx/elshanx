@@ -6,7 +6,7 @@ I'm a senior software engineer in Baku. At PASHA Bank I led the front end of the
 
 After work I make client websites and small developer tools. For freelance work, I can usually start right away, or within a week.
 
-https://github.com/user-attachments/assets/41ccc2bd-66e7-46c3-b950-42025572a289
+https://github.com/user-attachments/assets/6d38d45f-1b54-40aa-8642-e54ff6b1e363
 
 ### Projects
 
